@@ -7,7 +7,7 @@ FIELD_MAP = {
 }
 
 # Countries in scope. Adding a country = adding it here.
-COUNTRIES = ["France", "Germany", "Spain"]
+COUNTRIES = ["France", "Germany", "Spain", "Italy"]
 
 # Unique HubSpot property used to match records
 MATCH_PROPERTY = "salesforce_contact_id"
